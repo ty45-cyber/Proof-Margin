@@ -1,0 +1,1943 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+3%",
+  "segments": [
+    {
+      "name": "s1",
+      "text": "Autonomous agents now move real money on X Layer. A guard can block a bad payment, but teams still can't answer: is the policy wired correctly, why did this transfer pass or fail, and can I prove it later? PolicyProof is the assurance layer for that gap.",
+      "file": "C:\\Users\\Hp\\Desktop\\OKX Hackathon\\demo\\audio\\s1.mp3",
+      "words": [
+        {
+          "offset": 100.0,
+          "duration": 655.333,
+          "text": "Autonomous"
+        },
+        {
+          "offset": 767.458,
+          "duration": 376.208,
+          "text": "agents"
+        },
+        {
+          "offset": 1155.833,
+          "duration": 169.916,
+          "text": "now"
+        },
+        {
+          "offset": 1337.875,
+          "duration": 315.541,
+          "text": "move"
+        },
+        {
+          "offset": 1665.541,
+          "duration": 218.458,
+          "text": "real"
+        },
+        {
+          "offset": 1896.125,
+          "duration": 291.25,
+          "text": "money"
+        },
+        {
+          "offset": 2199.5,
+          "duration": 145.625,
+          "text": "on"
+        },
+        {
+          "offset": 2357.291,
+          "duration": 206.291,
+          "text": "X"
+        },
+        {
+          "offset": 2575.708,
+          "duration": 351.958,
+          "text": "Layer"
+        },
+        {
+          "offset": 3278.166,
+          "duration": 157.75,
+          "text": "A"
+        },
+        {
+          "offset": 3448.041,
+          "duration": 303.416,
+          "text": "guard"
+        },
+        {
+          "offset": 3763.583,
+          "duration": 121.375,
+          "text": "can"
+        },
+        {
+          "offset": 3897.083,
+          "duration": 267.0,
+          "text": "block"
+        },
+        {
+          "offset": 4176.208,
+          "duration": 48.5409,
+          "text": "a"
+        },
+        {
+          "offset": 4236.875,
+          "duration": 267.0,
+          "text": "bad"
+        },
+        {
+          "offset": 4516.0,
+          "duration": 412.625,
+          "text": "payment"
+        },
+        {
+          "offset": 5292.708,
+          "duration": 133.5,
+          "text": "but"
+        },
+        {
+          "offset": 5438.333,
+          "duration": 267.0,
+          "text": "teams"
+        },
+        {
+          "offset": 5717.458,
+          "duration": 218.458,
+          "text": "still"
+        },
+        {
+          "offset": 5948.041,
+          "duration": 254.875,
+          "text": "can't"
+        },
+        {
+          "offset": 6215.041,
+          "duration": 351.958,
+          "text": "answer"
+        },
+        {
+          "offset": 6991.75,
+          "duration": 72.833,
+          "text": "is"
+        },
+        {
+          "offset": 7076.708,
+          "duration": 97.083,
+          "text": "the"
+        },
+        {
+          "offset": 7185.916,
+          "duration": 449.041,
+          "text": "policy"
+        },
+        {
+          "offset": 7647.083,
+          "duration": 351.958,
+          "text": "wired"
+        },
+        {
+          "offset": 8011.166,
+          "duration": 521.833,
+          "text": "correctly"
+        },
+        {
+          "offset": 8909.208,
+          "duration": 121.375,
+          "text": "why"
+        },
+        {
+          "offset": 9042.708,
+          "duration": 109.208,
+          "text": "did"
+        },
+        {
+          "offset": 9164.083,
+          "duration": 121.375,
+          "text": "this"
+        },
+        {
+          "offset": 9297.583,
+          "duration": 497.583,
+          "text": "transfer"
+        },
+        {
+          "offset": 9807.291,
+          "duration": 315.541,
+          "text": "pass"
+        },
+        {
+          "offset": 10134.958,
+          "duration": 109.208,
+          "text": "or"
+        },
+        {
+          "offset": 10256.291,
+          "duration": 364.083,
+          "text": "fail"
+        },
+        {
+          "offset": 10960.208,
+          "duration": 60.666,
+          "text": "and"
+        },
+        {
+          "offset": 11033.0,
+          "duration": 121.375,
+          "text": "can"
+        },
+        {
+          "offset": 11166.5,
+          "duration": 72.833,
+          "text": "I"
+        },
+        {
+          "offset": 11251.458,
+          "duration": 206.291,
+          "text": "prove"
+        },
+        {
+          "offset": 11469.916,
+          "duration": 84.958,
+          "text": "it"
+        },
+        {
+          "offset": 11567.0,
+          "duration": 303.416,
+          "text": "later"
+        },
+        {
+          "offset": 12222.333,
+          "duration": 813.125,
+          "text": "PolicyProof"
+        },
+        {
+          "offset": 13096.125,
+          "duration": 84.958,
+          "text": "is"
+        },
+        {
+          "offset": 13193.208,
+          "duration": 97.083,
+          "text": "the"
+        },
+        {
+          "offset": 13302.416,
+          "duration": 509.708,
+          "text": "assurance"
+        },
+        {
+          "offset": 13824.291,
+          "duration": 242.708,
+          "text": "layer"
+        },
+        {
+          "offset": 14079.125,
+          "duration": 133.5,
+          "text": "for"
+        },
+        {
+          "offset": 14224.75,
+          "duration": 157.75,
+          "text": "that"
+        },
+        {
+          "offset": 14394.666,
+          "duration": 339.791,
+          "text": "gap"
+        }
+      ]
+    },
+    {
+      "name": "s2",
+      "text": "PolicyProof is a developer verification console built on Cerebr circuit thirty-nine, the TapeOut processor, and the existing GuardFactory on X Layer. Seven read-only checks cover network, circuit metadata, factory linkage, guard policy, token decimals, and an exhaustive eight-vector truth table. Verification is seven of seven; only input zero-x-zero-seven allows. Execution is separate: caps and funding are live, and the operator key is deliberately absent, which is reviewer mode.",
+      "file": "C:\\Users\\Hp\\Desktop\\OKX Hackathon\\demo\\audio\\s2.mp3",
+      "words": [
+        {
+          "offset": 100.0,
+          "duration": 813.125,
+          "text": "PolicyProof"
+        },
+        {
+          "offset": 973.791,
+          "duration": 121.375,
+          "text": "is"
+        },
+        {
+          "offset": 1107.291,
+          "duration": 60.666,
+          "text": "a"
+        },
+        {
+          "offset": 1180.083,
+          "duration": 485.416,
+          "text": "developer"
+        },
+        {
+          "offset": 1677.666,
+          "duration": 740.291,
+          "text": "verification"
+        },
+        {
+          "offset": 2430.083,
+          "duration": 449.041,
+          "text": "console"
+        },
+        {
+          "offset": 2891.25,
+          "duration": 242.708,
+          "text": "built"
+        },
+        {
+          "offset": 3158.25,
+          "duration": 109.208,
+          "text": "on"
+        },
+        {
+          "offset": 3279.625,
+          "duration": 461.166,
+          "text": "Cerebr"
+        },
+        {
+          "offset": 3752.916,
+          "duration": 339.791,
+          "text": "circuit"
+        },
+        {
+          "offset": 4104.875,
+          "duration": 643.208,
+          "text": "thirty-nine"
+        },
+        {
+          "offset": 5075.708,
+          "duration": 84.958,
+          "text": "the"
+        },
+        {
+          "offset": 5172.833,
+          "duration": 351.958,
+          "text": "TapeOut"
+        },
+        {
+          "offset": 5536.875,
+          "duration": 703.875,
+          "text": "processor"
+        },
+        {
+          "offset": 6592.708,
+          "duration": 48.5409,
+          "text": "and"
+        },
+        {
+          "offset": 6653.416,
+          "duration": 72.833,
+          "text": "the"
+        },
+        {
+          "offset": 6738.333,
+          "duration": 497.583,
+          "text": "existing"
+        },
+        {
+          "offset": 7248.041,
+          "duration": 800.958,
+          "text": "GuardFactory"
+        },
+        {
+          "offset": 8061.166,
+          "duration": 169.916,
+          "text": "on"
+        },
+        {
+          "offset": 8243.208,
+          "duration": 206.291,
+          "text": "X"
+        },
+        {
+          "offset": 8461.666,
+          "duration": 351.958,
+          "text": "Layer"
+        },
+        {
+          "offset": 9164.083,
+          "duration": 388.333,
+          "text": "Seven"
+        },
+        {
+          "offset": 9564.583,
+          "duration": 424.75,
+          "text": "read-only"
+        },
+        {
+          "offset": 10001.458,
+          "duration": 291.25,
+          "text": "checks"
+        },
+        {
+          "offset": 10304.875,
+          "duration": 242.708,
+          "text": "cover"
+        },
+        {
+          "offset": 10559.708,
+          "duration": 449.041,
+          "text": "network"
+        },
+        {
+          "offset": 11372.833,
+          "duration": 315.541,
+          "text": "circuit"
+        },
+        {
+          "offset": 11700.5,
+          "duration": 485.416,
+          "text": "metadata"
+        },
+        {
+          "offset": 12550.0,
+          "duration": 388.333,
+          "text": "factory"
+        },
+        {
+          "offset": 12950.5,
+          "duration": 436.875,
+          "text": "linkage"
+        },
+        {
+          "offset": 13593.708,
+          "duration": 267.0,
+          "text": "guard"
+        },
+        {
+          "offset": 13872.833,
+          "duration": 570.375,
+          "text": "policy"
+        },
+        {
+          "offset": 14710.208,
+          "duration": 315.541,
+          "text": "token"
+        },
+        {
+          "offset": 15037.875,
+          "duration": 594.666,
+          "text": "decimals"
+        },
+        {
+          "offset": 15826.708,
+          "duration": 121.375,
+          "text": "and"
+        },
+        {
+          "offset": 15960.208,
+          "duration": 60.666,
+          "text": "an"
+        },
+        {
+          "offset": 16033.0,
+          "duration": 534.0,
+          "text": "exhaustive"
+        },
+        {
+          "offset": 16603.416,
+          "duration": 424.75,
+          "text": "eight-vector"
+        },
+        {
+          "offset": 17040.291,
+          "duration": 230.583,
+          "text": "truth"
+        },
+        {
+          "offset": 17283.0,
+          "duration": 339.791,
+          "text": "table"
+        },
+        {
+          "offset": 17974.75,
+          "duration": 825.25,
+          "text": "Verification"
+        },
+        {
+          "offset": 18812.125,
+          "duration": 133.5,
+          "text": "is"
+        },
+        {
+          "offset": 18957.75,
+          "duration": 315.541,
+          "text": "seven"
+        },
+        {
+          "offset": 19285.416,
+          "duration": 84.958,
+          "text": "of"
+        },
+        {
+          "offset": 19382.541,
+          "duration": 376.208,
+          "text": "seven"
+        },
+        {
+          "offset": 20134.958,
+          "duration": 254.875,
+          "text": "only"
+        },
+        {
+          "offset": 20401.958,
+          "duration": 303.416,
+          "text": "input"
+        },
+        {
+          "offset": 20717.458,
+          "duration": 1177.166,
+          "text": "zero-x-zero-seven"
+        },
+        {
+          "offset": 21906.791,
+          "duration": 546.125,
+          "text": "allows"
+        },
+        {
+          "offset": 22804.875,
+          "duration": 691.75,
+          "text": "Execution"
+        },
+        {
+          "offset": 23508.75,
+          "duration": 109.208,
+          "text": "is"
+        },
+        {
+          "offset": 23630.083,
+          "duration": 412.625,
+          "text": "separate"
+        },
+        {
+          "offset": 24431.083,
+          "duration": 339.791,
+          "text": "caps"
+        },
+        {
+          "offset": 24783.0,
+          "duration": 97.083,
+          "text": "and"
+        },
+        {
+          "offset": 24892.25,
+          "duration": 315.541,
+          "text": "funding"
+        },
+        {
+          "offset": 25219.916,
+          "duration": 97.083,
+          "text": "are"
+        },
+        {
+          "offset": 25329.125,
+          "duration": 388.333,
+          "text": "live"
+        },
+        {
+          "offset": 26105.833,
+          "duration": 48.5409,
+          "text": "and"
+        },
+        {
+          "offset": 26166.5,
+          "duration": 109.208,
+          "text": "the"
+        },
+        {
+          "offset": 26287.875,
+          "duration": 485.416,
+          "text": "operator"
+        },
+        {
+          "offset": 26785.458,
+          "duration": 327.666,
+          "text": "key"
+        },
+        {
+          "offset": 27149.5,
+          "duration": 109.208,
+          "text": "is"
+        },
+        {
+          "offset": 27270.875,
+          "duration": 570.375,
+          "text": "deliberately"
+        },
+        {
+          "offset": 27853.416,
+          "duration": 449.041,
+          "text": "absent"
+        },
+        {
+          "offset": 28678.625,
+          "duration": 133.5,
+          "text": "which"
+        },
+        {
+          "offset": 28824.291,
+          "duration": 97.083,
+          "text": "is"
+        },
+        {
+          "offset": 28933.5,
+          "duration": 388.333,
+          "text": "reviewer"
+        },
+        {
+          "offset": 29334.0,
+          "duration": 327.666,
+          "text": "mode"
+        }
+      ]
+    },
+    {
+      "name": "s3",
+      "text": "In the Execution Inspector, PolicyProof reads caps, spent, and balance, then packs the three policy bits, calls previewInputs, and independently evaluates circuit thirty-nine. An allowlisted recipient at half a USDT gives input zero-x-zero-seven, verdict one: allow. Change only the recipient to the burn address, and bit zero drops: zero-x-zero-six, verdict zero, reject. Before any money moves.",
+      "file": "C:\\Users\\Hp\\Desktop\\OKX Hackathon\\demo\\audio\\s3.mp3",
+      "words": [
+        {
+          "offset": 100.0,
+          "duration": 157.75,
+          "text": "In"
+        },
+        {
+          "offset": 269.916,
+          "duration": 84.958,
+          "text": "the"
+        },
+        {
+          "offset": 367.0,
+          "duration": 582.541,
+          "text": "Execution"
+        },
+        {
+          "offset": 961.666,
+          "duration": 558.25,
+          "text": "Inspector"
+        },
+        {
+          "offset": 1774.75,
+          "duration": 703.875,
+          "text": "PolicyProof"
+        },
+        {
+          "offset": 2490.791,
+          "duration": 254.875,
+          "text": "reads"
+        },
+        {
+          "offset": 2757.75,
+          "duration": 521.833,
+          "text": "caps"
+        },
+        {
+          "offset": 3570.875,
+          "duration": 364.083,
+          "text": "spent"
+        },
+        {
+          "offset": 4299.041,
+          "duration": 60.666,
+          "text": "and"
+        },
+        {
+          "offset": 4371.833,
+          "duration": 594.666,
+          "text": "balance"
+        },
+        {
+          "offset": 5197.083,
+          "duration": 145.625,
+          "text": "then"
+        },
+        {
+          "offset": 5354.875,
+          "duration": 339.791,
+          "text": "packs"
+        },
+        {
+          "offset": 5706.791,
+          "duration": 97.083,
+          "text": "the"
+        },
+        {
+          "offset": 5816.0,
+          "duration": 303.416,
+          "text": "three"
+        },
+        {
+          "offset": 6131.541,
+          "duration": 521.833,
+          "text": "policy"
+        },
+        {
+          "offset": 6665.541,
+          "duration": 315.541,
+          "text": "bits"
+        },
+        {
+          "offset": 7211.666,
+          "duration": 267.0,
+          "text": "calls"
+        },
+        {
+          "offset": 7490.791,
+          "duration": 825.25,
+          "text": "previewInputs"
+        },
+        {
+          "offset": 8583.0,
+          "duration": 133.5,
+          "text": "and"
+        },
+        {
+          "offset": 8728.625,
+          "duration": 606.791,
+          "text": "independently"
+        },
+        {
+          "offset": 9359.708,
+          "duration": 667.458,
+          "text": "evaluates"
+        },
+        {
+          "offset": 10039.333,
+          "duration": 327.666,
+          "text": "circuit"
+        },
+        {
+          "offset": 10379.125,
+          "duration": 570.375,
+          "text": "thirty-nine"
+        },
+        {
+          "offset": 11300.0,
+          "duration": 169.916,
+          "text": "An"
+        },
+        {
+          "offset": 11482.041,
+          "duration": 509.708,
+          "text": "allowlisted"
+        },
+        {
+          "offset": 12003.875,
+          "duration": 521.833,
+          "text": "recipient"
+        },
+        {
+          "offset": 12537.875,
+          "duration": 84.958,
+          "text": "at"
+        },
+        {
+          "offset": 12634.958,
+          "duration": 242.708,
+          "text": "half"
+        },
+        {
+          "offset": 12889.791,
+          "duration": 36.4159,
+          "text": "a"
+        },
+        {
+          "offset": 12938.333,
+          "duration": 716.0,
+          "text": "USDT"
+        },
+        {
+          "offset": 13727.166,
+          "duration": 230.583,
+          "text": "gives"
+        },
+        {
+          "offset": 14030.583,
+          "duration": 364.083,
+          "text": "input"
+        },
+        {
+          "offset": 14406.791,
+          "duration": 1189.333,
+          "text": "zero-x-zero-seven"
+        },
+        {
+          "offset": 15948.041,
+          "duration": 351.958,
+          "text": "verdict"
+        },
+        {
+          "offset": 16312.125,
+          "duration": 194.166,
+          "text": "one"
+        },
+        {
+          "offset": 16882.541,
+          "duration": 303.416,
+          "text": "allow"
+        },
+        {
+          "offset": 17537.875,
+          "duration": 461.166,
+          "text": "Change"
+        },
+        {
+          "offset": 18059.708,
+          "duration": 194.166,
+          "text": "only"
+        },
+        {
+          "offset": 18266.0,
+          "duration": 84.958,
+          "text": "the"
+        },
+        {
+          "offset": 18363.125,
+          "duration": 485.416,
+          "text": "recipient"
+        },
+        {
+          "offset": 18860.666,
+          "duration": 60.666,
+          "text": "to"
+        },
+        {
+          "offset": 18933.5,
+          "duration": 109.208,
+          "text": "the"
+        },
+        {
+          "offset": 19054.875,
+          "duration": 254.875,
+          "text": "burn"
+        },
+        {
+          "offset": 19321.833,
+          "duration": 558.25,
+          "text": "address"
+        },
+        {
+          "offset": 20147.083,
+          "duration": 121.375,
+          "text": "and"
+        },
+        {
+          "offset": 20280.583,
+          "duration": 206.291,
+          "text": "bit"
+        },
+        {
+          "offset": 20499.041,
+          "duration": 351.958,
+          "text": "zero"
+        },
+        {
+          "offset": 20863.125,
+          "duration": 449.041,
+          "text": "drops"
+        },
+        {
+          "offset": 21603.416,
+          "duration": 1322.833,
+          "text": "zero-x-zero-six"
+        },
+        {
+          "offset": 23168.916,
+          "duration": 339.791,
+          "text": "verdict"
+        },
+        {
+          "offset": 23520.875,
+          "duration": 376.208,
+          "text": "zero"
+        },
+        {
+          "offset": 24261.166,
+          "duration": 436.875,
+          "text": "reject"
+        },
+        {
+          "offset": 25050.0,
+          "duration": 364.083,
+          "text": "Before"
+        },
+        {
+          "offset": 25426.208,
+          "duration": 121.375,
+          "text": "any"
+        },
+        {
+          "offset": 25559.708,
+          "duration": 242.708,
+          "text": "money"
+        },
+        {
+          "offset": 25814.583,
+          "duration": 436.875,
+          "text": "moves"
+        }
+      ]
+    },
+    {
+      "name": "s4",
+      "text": "Previews are not proof. A blocked spend is still a mined transaction: it returns false and emits Blocked, without reverting. The Transaction Evidence Verifier decodes the receipt itself. Here is the allowed transfer: zero-x-zero-seven, verdict one, Spent. And the blocked transfer: zero-x-zero-six, verdict zero, Blocked. It works on any GuardedWallet, so a reviewer can audit an agent without owning its keys.",
+      "file": "C:\\Users\\Hp\\Desktop\\OKX Hackathon\\demo\\audio\\s4.mp3",
+      "words": [
+        {
+          "offset": 100.0,
+          "duration": 485.416,
+          "text": "Previews"
+        },
+        {
+          "offset": 597.583,
+          "duration": 84.958,
+          "text": "are"
+        },
+        {
+          "offset": 694.666,
+          "duration": 218.458,
+          "text": "not"
+        },
+        {
+          "offset": 925.25,
+          "duration": 364.083,
+          "text": "proof"
+        },
+        {
+          "offset": 1639.791,
+          "duration": 157.75,
+          "text": "A"
+        },
+        {
+          "offset": 1809.708,
+          "duration": 303.416,
+          "text": "blocked"
+        },
+        {
+          "offset": 2125.25,
+          "duration": 327.666,
+          "text": "spend"
+        },
+        {
+          "offset": 2477.166,
+          "duration": 84.958,
+          "text": "is"
+        },
+        {
+          "offset": 2574.291,
+          "duration": 254.875,
+          "text": "still"
+        },
+        {
+          "offset": 2841.25,
+          "duration": 48.5409,
+          "text": "a"
+        },
+        {
+          "offset": 2901.958,
+          "duration": 291.25,
+          "text": "mined"
+        },
+        {
+          "offset": 3205.333,
+          "duration": 776.708,
+          "text": "transaction"
+        },
+        {
+          "offset": 4297.583,
+          "duration": 48.5409,
+          "text": "it"
+        },
+        {
+          "offset": 4358.25,
+          "duration": 449.041,
+          "text": "returns"
+        },
+        {
+          "offset": 4819.416,
+          "duration": 436.875,
+          "text": "false"
+        },
+        {
+          "offset": 5268.458,
+          "duration": 145.625,
+          "text": "and"
+        },
+        {
+          "offset": 5426.208,
+          "duration": 303.416,
+          "text": "emits"
+        },
+        {
+          "offset": 5741.75,
+          "duration": 449.041,
+          "text": "Blocked"
+        },
+        {
+          "offset": 6469.916,
+          "duration": 351.958,
+          "text": "without"
+        },
+        {
+          "offset": 6834.0,
+          "duration": 449.041,
+          "text": "reverting"
+        },
+        {
+          "offset": 7634.958,
+          "duration": 169.916,
+          "text": "The"
+        },
+        {
+          "offset": 7817.0,
+          "duration": 788.833,
+          "text": "Transaction"
+        },
+        {
+          "offset": 8617.958,
+          "duration": 400.5,
+          "text": "Evidence"
+        },
+        {
+          "offset": 9030.583,
+          "duration": 655.333,
+          "text": "Verifier"
+        },
+        {
+          "offset": 9698.041,
+          "duration": 461.166,
+          "text": "decodes"
+        },
+        {
+          "offset": 10171.375,
+          "duration": 72.833,
+          "text": "the"
+        },
+        {
+          "offset": 10256.291,
+          "duration": 339.791,
+          "text": "receipt"
+        },
+        {
+          "offset": 10608.25,
+          "duration": 509.708,
+          "text": "itself"
+        },
+        {
+          "offset": 11469.916,
+          "duration": 194.166,
+          "text": "Here"
+        },
+        {
+          "offset": 11676.208,
+          "duration": 72.833,
+          "text": "is"
+        },
+        {
+          "offset": 11761.166,
+          "duration": 72.833,
+          "text": "the"
+        },
+        {
+          "offset": 11846.125,
+          "duration": 315.541,
+          "text": "allowed"
+        },
+        {
+          "offset": 12173.791,
+          "duration": 570.375,
+          "text": "transfer"
+        },
+        {
+          "offset": 13132.541,
+          "duration": 1201.458,
+          "text": "zero-x-zero-seven"
+        },
+        {
+          "offset": 14625.25,
+          "duration": 327.666,
+          "text": "verdict"
+        },
+        {
+          "offset": 14965.041,
+          "duration": 194.166,
+          "text": "one"
+        },
+        {
+          "offset": 15474.75,
+          "duration": 376.208,
+          "text": "Spent"
+        },
+        {
+          "offset": 16202.916,
+          "duration": 157.75,
+          "text": "And"
+        },
+        {
+          "offset": 16372.833,
+          "duration": 72.833,
+          "text": "the"
+        },
+        {
+          "offset": 16457.75,
+          "duration": 291.25,
+          "text": "blocked"
+        },
+        {
+          "offset": 16761.166,
+          "duration": 558.25,
+          "text": "transfer"
+        },
+        {
+          "offset": 17683.5,
+          "duration": 1334.958,
+          "text": "zero-x-zero-six"
+        },
+        {
+          "offset": 19261.166,
+          "duration": 351.958,
+          "text": "verdict"
+        },
+        {
+          "offset": 19625.25,
+          "duration": 388.333,
+          "text": "zero"
+        },
+        {
+          "offset": 20304.875,
+          "duration": 400.5,
+          "text": "Blocked"
+        },
+        {
+          "offset": 21057.291,
+          "duration": 169.916,
+          "text": "It"
+        },
+        {
+          "offset": 21239.333,
+          "duration": 242.708,
+          "text": "works"
+        },
+        {
+          "offset": 21494.166,
+          "duration": 157.75,
+          "text": "on"
+        },
+        {
+          "offset": 21688.333,
+          "duration": 182.041,
+          "text": "any"
+        },
+        {
+          "offset": 21882.541,
+          "duration": 667.458,
+          "text": "GuardedWallet"
+        },
+        {
+          "offset": 22950.5,
+          "duration": 121.375,
+          "text": "so"
+        },
+        {
+          "offset": 23084.0,
+          "duration": 48.5409,
+          "text": "a"
+        },
+        {
+          "offset": 23144.666,
+          "duration": 461.166,
+          "text": "reviewer"
+        },
+        {
+          "offset": 23617.958,
+          "duration": 145.625,
+          "text": "can"
+        },
+        {
+          "offset": 23775.708,
+          "duration": 267.0,
+          "text": "audit"
+        },
+        {
+          "offset": 24054.875,
+          "duration": 84.958,
+          "text": "an"
+        },
+        {
+          "offset": 24151.958,
+          "duration": 351.958,
+          "text": "agent"
+        },
+        {
+          "offset": 24516.0,
+          "duration": 339.791,
+          "text": "without"
+        },
+        {
+          "offset": 24892.25,
+          "duration": 242.708,
+          "text": "owning"
+        },
+        {
+          "offset": 25147.083,
+          "duration": 121.375,
+          "text": "its"
+        },
+        {
+          "offset": 25280.583,
+          "duration": 436.875,
+          "text": "keys"
+        }
+      ]
+    },
+    {
+      "name": "s5",
+      "text": "The core workflow is regression testing. The guided suite covers authorized spend, unapproved recipient, over-cap, and an adaptive daily-limit test that consumes the remaining allowance before probing again. Each step records preview and authoritative event side by side, then exports JSON. This run stays read-only: executing A through D needs a funded guard and the operator key. Setup is where an owner deploys a guard, allowlists recipients, sets caps, and appoints the agent.",
+      "file": "C:\\Users\\Hp\\Desktop\\OKX Hackathon\\demo\\audio\\s5.mp3",
+      "words": [
+        {
+          "offset": 100.0,
+          "duration": 169.916,
+          "text": "The"
+        },
+        {
+          "offset": 282.041,
+          "duration": 230.583,
+          "text": "core"
+        },
+        {
+          "offset": 524.75,
+          "duration": 473.291,
+          "text": "workflow"
+        },
+        {
+          "offset": 1010.208,
+          "duration": 121.375,
+          "text": "is"
+        },
+        {
+          "offset": 1143.708,
+          "duration": 461.166,
+          "text": "regression"
+        },
+        {
+          "offset": 1617.0,
+          "duration": 412.625,
+          "text": "testing"
+        },
+        {
+          "offset": 2380.083,
+          "duration": 169.916,
+          "text": "The"
+        },
+        {
+          "offset": 2562.125,
+          "duration": 351.958,
+          "text": "guided"
+        },
+        {
+          "offset": 2926.208,
+          "duration": 291.25,
+          "text": "suite"
+        },
+        {
+          "offset": 3229.625,
+          "duration": 315.541,
+          "text": "covers"
+        },
+        {
+          "offset": 3557.291,
+          "duration": 570.375,
+          "text": "authorized"
+        },
+        {
+          "offset": 4139.791,
+          "duration": 436.875,
+          "text": "spend"
+        },
+        {
+          "offset": 4940.791,
+          "duration": 497.583,
+          "text": "unapproved"
+        },
+        {
+          "offset": 5450.5,
+          "duration": 558.25,
+          "text": "recipient"
+        },
+        {
+          "offset": 6348.541,
+          "duration": 570.375,
+          "text": "over-cap"
+        },
+        {
+          "offset": 7270.875,
+          "duration": 72.833,
+          "text": "and"
+        },
+        {
+          "offset": 7355.833,
+          "duration": 48.5409,
+          "text": "an"
+        },
+        {
+          "offset": 7416.5,
+          "duration": 509.708,
+          "text": "adaptive"
+        },
+        {
+          "offset": 7938.333,
+          "duration": 570.375,
+          "text": "daily-limit"
+        },
+        {
+          "offset": 8520.875,
+          "duration": 315.541,
+          "text": "test"
+        },
+        {
+          "offset": 8872.833,
+          "duration": 109.208,
+          "text": "that"
+        },
+        {
+          "offset": 8994.166,
+          "duration": 436.875,
+          "text": "consumes"
+        },
+        {
+          "offset": 9443.208,
+          "duration": 84.958,
+          "text": "the"
+        },
+        {
+          "offset": 9540.291,
+          "duration": 461.166,
+          "text": "remaining"
+        },
+        {
+          "offset": 10013.583,
+          "duration": 436.875,
+          "text": "allowance"
+        },
+        {
+          "offset": 10462.625,
+          "duration": 339.791,
+          "text": "before"
+        },
+        {
+          "offset": 10814.583,
+          "duration": 376.208,
+          "text": "probing"
+        },
+        {
+          "offset": 11202.916,
+          "duration": 327.666,
+          "text": "again"
+        },
+        {
+          "offset": 11882.541,
+          "duration": 254.875,
+          "text": "Each"
+        },
+        {
+          "offset": 12149.5,
+          "duration": 267.0,
+          "text": "step"
+        },
+        {
+          "offset": 12428.625,
+          "duration": 364.083,
+          "text": "records"
+        },
+        {
+          "offset": 12804.875,
+          "duration": 497.583,
+          "text": "preview"
+        },
+        {
+          "offset": 13423.791,
+          "duration": 133.5,
+          "text": "and"
+        },
+        {
+          "offset": 13569.416,
+          "duration": 667.458,
+          "text": "authoritative"
+        },
+        {
+          "offset": 14249.041,
+          "duration": 242.708,
+          "text": "event"
+        },
+        {
+          "offset": 14503.875,
+          "duration": 291.25,
+          "text": "side"
+        },
+        {
+          "offset": 14807.291,
+          "duration": 157.75,
+          "text": "by"
+        },
+        {
+          "offset": 14977.166,
+          "duration": 400.5,
+          "text": "side"
+        },
+        {
+          "offset": 15681.083,
+          "duration": 97.083,
+          "text": "then"
+        },
+        {
+          "offset": 15790.291,
+          "duration": 436.875,
+          "text": "exports"
+        },
+        {
+          "offset": 16239.333,
+          "duration": 558.25,
+          "text": "JSON"
+        },
+        {
+          "offset": 17149.5,
+          "duration": 254.875,
+          "text": "This"
+        },
+        {
+          "offset": 17416.5,
+          "duration": 182.041,
+          "text": "run"
+        },
+        {
+          "offset": 17610.666,
+          "duration": 339.791,
+          "text": "stays"
+        },
+        {
+          "offset": 17962.625,
+          "duration": 570.375,
+          "text": "read-only"
+        },
+        {
+          "offset": 18994.166,
+          "duration": 546.125,
+          "text": "executing"
+        },
+        {
+          "offset": 19552.416,
+          "duration": 48.5409,
+          "text": "A"
+        },
+        {
+          "offset": 19613.125,
+          "duration": 194.166,
+          "text": "through"
+        },
+        {
+          "offset": 19819.416,
+          "duration": 230.583,
+          "text": "D"
+        },
+        {
+          "offset": 20062.125,
+          "duration": 242.708,
+          "text": "needs"
+        },
+        {
+          "offset": 20317.0,
+          "duration": 48.5409,
+          "text": "a"
+        },
+        {
+          "offset": 20377.666,
+          "duration": 364.083,
+          "text": "funded"
+        },
+        {
+          "offset": 20753.875,
+          "duration": 412.625,
+          "text": "guard"
+        },
+        {
+          "offset": 21251.458,
+          "duration": 121.375,
+          "text": "and"
+        },
+        {
+          "offset": 21384.958,
+          "duration": 97.083,
+          "text": "the"
+        },
+        {
+          "offset": 21494.166,
+          "duration": 497.583,
+          "text": "operator"
+        },
+        {
+          "offset": 22003.875,
+          "duration": 279.125,
+          "text": "key"
+        },
+        {
+          "offset": 22634.958,
+          "duration": 521.833,
+          "text": "Setup"
+        },
+        {
+          "offset": 23229.625,
+          "duration": 109.208,
+          "text": "is"
+        },
+        {
+          "offset": 23350.958,
+          "duration": 121.375,
+          "text": "where"
+        },
+        {
+          "offset": 23484.458,
+          "duration": 109.208,
+          "text": "an"
+        },
+        {
+          "offset": 23642.25,
+          "duration": 230.583,
+          "text": "owner"
+        },
+        {
+          "offset": 23884.958,
+          "duration": 424.75,
+          "text": "deploys"
+        },
+        {
+          "offset": 24321.833,
+          "duration": 48.5409,
+          "text": "a"
+        },
+        {
+          "offset": 24382.541,
+          "duration": 424.75,
+          "text": "guard"
+        },
+        {
+          "offset": 25122.833,
+          "duration": 424.75,
+          "text": "allowlists"
+        },
+        {
+          "offset": 25559.708,
+          "duration": 643.208,
+          "text": "recipients"
+        },
+        {
+          "offset": 26494.166,
+          "duration": 242.708,
+          "text": "sets"
+        },
+        {
+          "offset": 26749.041,
+          "duration": 412.625,
+          "text": "caps"
+        },
+        {
+          "offset": 27392.25,
+          "duration": 145.625,
+          "text": "and"
+        },
+        {
+          "offset": 27550.0,
+          "duration": 400.5,
+          "text": "appoints"
+        },
+        {
+          "offset": 27962.625,
+          "duration": 97.083,
+          "text": "the"
+        },
+        {
+          "offset": 28071.833,
+          "duration": 400.5,
+          "text": "agent"
+        }
+      ]
+    },
+    {
+      "name": "s6",
+      "text": "The limitations are honest: circuit thirty-nine, the processor, and the guard contracts are NetLayer's, not ours. The contracts are unaudited. Scope is controlled ERC-20 transfers, not arbitrary calls. And the daily window is twenty-five hourly buckets, not an exact twenty-four hours. The upside is a repeatable release gate: verify, preview, test, and prove from receipts. Teams pay for hosted regression runs, evidence retention, and launch-review reports. PolicyProof, live at policyproof-gamma dot vercel dot app.",
+      "file": "C:\\Users\\Hp\\Desktop\\OKX Hackathon\\demo\\audio\\s6.mp3",
+      "words": [
+        {
+          "offset": 100.0,
+          "duration": 169.916,
+          "text": "The"
+        },
+        {
+          "offset": 282.041,
+          "duration": 606.791,
+          "text": "limitations"
+        },
+        {
+          "offset": 900.958,
+          "duration": 145.625,
+          "text": "are"
+        },
+        {
+          "offset": 1058.75,
+          "duration": 388.333,
+          "text": "honest"
+        },
+        {
+          "offset": 1738.333,
+          "duration": 327.666,
+          "text": "circuit"
+        },
+        {
+          "offset": 2078.166,
+          "duration": 618.916,
+          "text": "thirty-nine"
+        },
+        {
+          "offset": 2939.791,
+          "duration": 84.958,
+          "text": "the"
+        },
+        {
+          "offset": 3036.875,
+          "duration": 716.0,
+          "text": "processor"
+        },
+        {
+          "offset": 4044.166,
+          "duration": 48.5409,
+          "text": "and"
+        },
+        {
+          "offset": 4104.875,
+          "duration": 84.958,
+          "text": "the"
+        },
+        {
+          "offset": 4201.958,
+          "duration": 315.541,
+          "text": "guard"
+        },
+        {
+          "offset": 4529.625,
+          "duration": 558.25,
+          "text": "contracts"
+        },
+        {
+          "offset": 5100.0,
+          "duration": 109.208,
+          "text": "are"
+        },
+        {
+          "offset": 5221.375,
+          "duration": 643.208,
+          "text": "NetLayer's"
+        },
+        {
+          "offset": 5998.041,
+          "duration": 218.458,
+          "text": "not"
+        },
+        {
+          "offset": 6228.625,
+          "duration": 339.791,
+          "text": "ours"
+        },
+        {
+          "offset": 6918.916,
+          "duration": 169.916,
+          "text": "The"
+        },
+        {
+          "offset": 7100.958,
+          "duration": 534.0,
+          "text": "contracts"
+        },
+        {
+          "offset": 7647.083,
+          "duration": 109.208,
+          "text": "are"
+        },
+        {
+          "offset": 7768.458,
+          "duration": 534.0,
+          "text": "unaudited"
+        },
+        {
+          "offset": 8654.375,
+          "duration": 424.75,
+          "text": "Scope"
+        },
+        {
+          "offset": 9103.416,
+          "duration": 84.958,
+          "text": "is"
+        },
+        {
+          "offset": 9200.5,
+          "duration": 473.291,
+          "text": "controlled"
+        },
+        {
+          "offset": 9758.75,
+          "duration": 1007.25,
+          "text": "ERC-20"
+        },
+        {
+          "offset": 10778.166,
+          "duration": 643.208,
+          "text": "transfers"
+        },
+        {
+          "offset": 11530.583,
+          "duration": 230.583,
+          "text": "not"
+        },
+        {
+          "offset": 11773.291,
+          "duration": 558.25,
+          "text": "arbitrary"
+        },
+        {
+          "offset": 12343.708,
+          "duration": 424.75,
+          "text": "calls"
+        },
+        {
+          "offset": 13120.375,
+          "duration": 157.75,
+          "text": "And"
+        },
+        {
+          "offset": 13290.291,
+          "duration": 84.958,
+          "text": "the"
+        },
+        {
+          "offset": 13387.375,
+          "duration": 279.125,
+          "text": "daily"
+        },
+        {
+          "offset": 13678.625,
+          "duration": 400.5,
+          "text": "window"
+        },
+        {
+          "offset": 14091.25,
+          "duration": 121.375,
+          "text": "is"
+        },
+        {
+          "offset": 14224.75,
+          "duration": 582.541,
+          "text": "twenty-five"
+        },
+        {
+          "offset": 14819.416,
+          "duration": 303.416,
+          "text": "hourly"
+        },
+        {
+          "offset": 15134.958,
+          "duration": 509.708,
+          "text": "buckets"
+        },
+        {
+          "offset": 15766.0,
+          "duration": 218.458,
+          "text": "not"
+        },
+        {
+          "offset": 15996.583,
+          "duration": 72.833,
+          "text": "an"
+        },
+        {
+          "offset": 16081.541,
+          "duration": 376.208,
+          "text": "exact"
+        },
+        {
+          "offset": 16469.916,
+          "duration": 485.416,
+          "text": "twenty-four"
+        },
+        {
+          "offset": 16967.458,
+          "duration": 412.625,
+          "text": "hours"
+        },
+        {
+          "offset": 17732.041,
+          "duration": 194.166,
+          "text": "The"
+        },
+        {
+          "offset": 17938.333,
+          "duration": 449.041,
+          "text": "upside"
+        },
+        {
+          "offset": 18411.666,
+          "duration": 97.083,
+          "text": "is"
+        },
+        {
+          "offset": 18520.875,
+          "duration": 48.5409,
+          "text": "a"
+        },
+        {
+          "offset": 18581.541,
+          "duration": 509.708,
+          "text": "repeatable"
+        },
+        {
+          "offset": 19103.416,
+          "duration": 315.541,
+          "text": "release"
+        },
+        {
+          "offset": 19431.083,
+          "duration": 267.0,
+          "text": "gate"
+        },
+        {
+          "offset": 20074.291,
+          "duration": 521.833,
+          "text": "verify"
+        },
+        {
+          "offset": 20850.958,
+          "duration": 497.583,
+          "text": "preview"
+        },
+        {
+          "offset": 21676.208,
+          "duration": 436.875,
+          "text": "test"
+        },
+        {
+          "offset": 22392.25,
+          "duration": 48.5409,
+          "text": "and"
+        },
+        {
+          "offset": 22452.916,
+          "duration": 303.416,
+          "text": "prove"
+        },
+        {
+          "offset": 22768.458,
+          "duration": 145.625,
+          "text": "from"
+        },
+        {
+          "offset": 22926.208,
+          "duration": 546.125,
+          "text": "receipts"
+        },
+        {
+          "offset": 23824.291,
+          "duration": 327.666,
+          "text": "Teams"
+        },
+        {
+          "offset": 24164.083,
+          "duration": 182.041,
+          "text": "pay"
+        },
+        {
+          "offset": 24358.25,
+          "duration": 157.75,
+          "text": "for"
+        },
+        {
+          "offset": 24528.166,
+          "duration": 364.083,
+          "text": "hosted"
+        },
+        {
+          "offset": 24904.375,
+          "duration": 509.708,
+          "text": "regression"
+        },
+        {
+          "offset": 25426.208,
+          "duration": 315.541,
+          "text": "runs"
+        },
+        {
+          "offset": 26069.416,
+          "duration": 303.416,
+          "text": "evidence"
+        },
+        {
+          "offset": 26384.958,
+          "duration": 509.708,
+          "text": "retention"
+        },
+        {
+          "offset": 27222.333,
+          "duration": 84.958,
+          "text": "and"
+        },
+        {
+          "offset": 27319.416,
+          "duration": 509.708,
+          "text": "launch-review"
+        },
+        {
+          "offset": 27841.25,
+          "duration": 570.375,
+          "text": "reports"
+        },
+        {
+          "offset": 28763.583,
+          "duration": 825.25,
+          "text": "PolicyProof"
+        },
+        {
+          "offset": 29867.958,
+          "duration": 133.5,
+          "text": "live"
+        },
+        {
+          "offset": 30013.583,
+          "duration": 109.208,
+          "text": "at"
+        },
+        {
+          "offset": 30134.958,
+          "duration": 1055.833,
+          "text": "policyproof-gamma"
+        },
+        {
+          "offset": 31215.041,
+          "duration": 218.458,
+          "text": "dot"
+        },
+        {
+          "offset": 31445.625,
+          "duration": 376.208,
+          "text": "vercel"
+        },
+        {
+          "offset": 31834.0,
+          "duration": 218.458,
+          "text": "dot"
+        },
+        {
+          "offset": 32064.583,
+          "duration": 242.708,
+          "text": "app."
+        }
+      ]
+    }
+  ]
+}
